@@ -41,4 +41,4 @@ You can also have the unit made with an uncloned remote and perform the cloning 
 
 Email: skopik.stepan@gmail.com
 
-Telegram: @stepan_skop
+Telegram: [@stepan_skop](https://t.me/stepan_skop)
