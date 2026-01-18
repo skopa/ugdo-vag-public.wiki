@@ -31,4 +31,4 @@ Bytes | Variant
 
 ## Schematic
 
-<img width="1280" height="1600" alt="schematic" src="https://github.com/user-attachments/assets/5a9fa1e9-d787-4f61-917e-4298e498dab4" />
+<img width="720" height="960" alt="schematic" src="https://github.com/user-attachments/assets/5a9fa1e9-d787-4f61-917e-4298e498dab4" />
