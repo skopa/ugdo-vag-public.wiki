@@ -36,7 +36,7 @@ as a whole and soldered to the corresponding connector outputs.
 The remote is sent for soldering and returned as part of the control unit.
 You can also have the unit made with an uncloned remote and perform the cloning later - yourself.
 
-![Alt text for the image](./inside.jpg)
+![inside](https://github.com/user-attachments/assets/d4d57b4b-7ccf-4700-a042-895a29e2f938)
 
 
 Email: skopik.stepan@gmail.com
