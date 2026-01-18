@@ -29,3 +29,6 @@ Bytes | Variant
 310000 | Country code: 1 (EU), Total buttons: 3
 210000 | Country code: 1 (EU), Total buttons: 8
 
+## Schematic
+
+<img width="1280" height="1600" alt="schematic" src="https://github.com/user-attachments/assets/97b4ee5c-9c00-4095-9ca7-a47563b2df9d" />
