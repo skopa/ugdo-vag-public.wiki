@@ -9,11 +9,7 @@ None.
 
 The unit is installed without any modifications to the vehicle's factory wiring and performs,
 or where not needed - emulates the factory HomeLink system functions.
-The unit also replicates all factory functions,
-
-https://github.com/user-attachments/assets/8be62db6-3e06-48e6-9293-09cd5c4397e3
-
- such as sleep mode, diagnostics, and coding.
+The unit also replicates all factory functions, such as sleep mode, diagnostics, and coding.
 
 More details about how it was developed can be found here: https://hackaday.io/project/202595-opensource-homelink-ecu-for-vag
 
@@ -28,8 +24,6 @@ an extra wake-up signal to start transmitting data packets over the radio.
 
 
 https://github.com/user-attachments/assets/8ab81dbb-9f56-4392-8f3c-a961b78c35bc
-
-
 https://github.com/user-attachments/assets/5d13d5d4-f27a-4e45-8ccc-fefc353be145
 
 
